@@ -1,0 +1,9 @@
+build/
+*.s
+*.o
+arithmetic
+operations
+condition
+loop
+optimize
+analyze
